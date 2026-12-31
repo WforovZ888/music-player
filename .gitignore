@@ -1,0 +1,12 @@
+# 编译产物
+*.exe
+*.out
+*.o
+music_player
+music-play/music_player
+music-play/music_player.exe
+
+# macOS / 编辑器文件
+.DS_Store
+*.dSYM/
+.vscode/
